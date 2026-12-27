@@ -4,7 +4,6 @@ compatibility_date = "2026-12-27"
 [build]
   command = ""
   functions = "pages/functions"
-  publish = "."
 
 [[d1_databases]]
   binding = "DB"
