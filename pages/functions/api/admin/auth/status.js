@@ -1,6 +1,6 @@
-import { createRouteHandler, methods, only, jsonBody } from '../../_shared/route.js';
-import { initDatabase } from '../../_shared/db.js';
-import { createSecurityLogger } from '../../_shared/logger.js';
+import { createRouteHandler, methods, only, jsonBody } from '../../../_shared/route.js';
+import { initDatabase } from '../../../_shared/db.js';
+import { createSecurityLogger } from '../../../_shared/logger.js';
 
 export const onRequestGet = createRouteHandler({
   requireAuth: false,

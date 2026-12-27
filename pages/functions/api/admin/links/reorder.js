@@ -1,7 +1,7 @@
-import { createRouteHandler, methods, only, jsonBody } from '../../_shared/route.js';
-import { initDatabase } from '../../_shared/db.js';
-import { validateOrderIds } from '../../_shared/validation.js';
-import { createSecurityLogger } from '../../_shared/logger.js';
+import { createRouteHandler, methods, only, jsonBody } from '../../../_shared/route.js';
+import { initDatabase } from '../../../_shared/db.js';
+import { validateOrderIds } from '../../../_shared/validation.js';
+import { createSecurityLogger } from '../../../_shared/logger.js';
 
 export const onRequestPost = createRouteHandler({
   requireAuth: true,

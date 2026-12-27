@@ -1,7 +1,7 @@
-import { createRouteHandler, methods, only, jsonBody } from '../../_shared/route.js';
-import { initDatabase } from '../../_shared/db.js';
-import { parsePositiveId } from '../../_shared/utils.js';
-import { createSecurityLogger } from '../../_shared/logger.js';
+import { createRouteHandler, methods, only, jsonBody } from '../../../_shared/route.js';
+import { initDatabase } from '../../../_shared/db.js';
+import { parsePositiveId } from '../../../_shared/utils.js';
+import { createSecurityLogger } from '../../../_shared/logger.js';
 
 export const onRequestPatch = createRouteHandler({
   requireAuth: true,

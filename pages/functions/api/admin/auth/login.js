@@ -1,8 +1,8 @@
-import { createRouteHandler, methods, only, jsonBody } from '../../_shared/route.js';
-import { initDatabase } from '../../_shared/db.js';
-import { loadConfig } from '../../_shared/config.js';
-import { verifyPassword, burnPasswordCheck, createSession, serializeCookie, isSecureRequest } from '../../_shared/auth.js';
-import { createSecurityLogger } from '../../_shared/logger.js';
+import { createRouteHandler, methods, only, jsonBody } from '../../../_shared/route.js';
+import { initDatabase } from '../../../_shared/db.js';
+import { loadConfig } from '../../../_shared/config.js';
+import { verifyPassword, burnPasswordCheck, createSession, serializeCookie, isSecureRequest } from '../../../_shared/auth.js';
+import { createSecurityLogger } from '../../../_shared/logger.js';
 
 const loginLimiterByUser = new Map();
 const loginLimiterByIp = new Map();

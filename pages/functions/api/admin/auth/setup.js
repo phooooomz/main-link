@@ -1,9 +1,9 @@
-import { createRouteHandler, methods, only, jsonBody } from '../../_shared/route.js';
-import { initDatabase } from '../../_shared/db.js';
-import { loadConfig } from '../../_shared/config.js';
-import { validateUsername, validatePassword } from '../../_shared/validation.js';
-import { hashPassword, createSession, serializeCookie, isSecureRequest } from '../../_shared/auth.js';
-import { createSecurityLogger } from '../../_shared/logger.js';
+import { createRouteHandler, methods, only, jsonBody } from '../../../_shared/route.js';
+import { initDatabase } from '../../../_shared/db.js';
+import { loadConfig } from '../../../_shared/config.js';
+import { validateUsername, validatePassword } from '../../../_shared/validation.js';
+import { hashPassword, createSession, serializeCookie, isSecureRequest } from '../../../_shared/auth.js';
+import { createSecurityLogger } from '../../../_shared/logger.js';
 
 export const onRequestPost = createRouteHandler({
   requireAuth: false,
