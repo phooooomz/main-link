@@ -14,7 +14,7 @@ export function errorJson(res, status, message, { corsOrigin } = {}) {
   return sendJson(res, status, { error: message }, { corsOrigin });
 }
 
-function getClientIp(req, trustProxy = false) {
+export function getClientIp(req, trustProxy = false) {
   if (trustProxy) {
     const forwarded = req.headers.get('x-forwarded-for');
     if (forwarded && forwarded.trim()) {
@@ -26,7 +26,7 @@ function getClientIp(req, trustProxy = false) {
   return req.headers.get('cf-connecting-ip') || 'unknown';
 }
 
-function requestOrigin(req) {
+export function requestOrigin(req) {
   const origin = req.headers.get('origin');
   if (origin) return origin;
   const referer = req.headers.get('referer');
@@ -91,5 +91,4 @@ export const CLICK_TARGETS = {
   highlight: { table: 'highlights', event: 'highlight_click' },
 };
 
-export { getClientIp, requestOrigin, pathOnly, parsePositiveId, originAllowed };
 
