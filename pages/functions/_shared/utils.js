@@ -91,4 +91,5 @@ export const CLICK_TARGETS = {
   highlight: { table: 'highlights', event: 'highlight_click' },
 };
 
+export { getClientIp, requestOrigin, pathOnly, parsePositiveId, originAllowed };
 
