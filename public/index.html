@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090b" />
+    <title>Minimal Biolink</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/tokens.css" />
+    <link rel="stylesheet" href="/css/biolink.css" />
+  </head>
+  <body class="biolink-body">
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <header class="top-actions">
+        <div class="brand-chip">
+          <span class="dot" id="brand-chip-dot" aria-hidden="true"></span>
+          <span id="brand-chip-text">Biolink</span>
+        </div>
+        <div class="top-btn-group">
+          <button
+            type="button"
+            class="icon-btn"
+            id="share-btn"
+            aria-label="แชร์หรือคัดลอกลิงก์หน้านี้"
+            title="แชร์ลิงก์"
+          ></button>
+
+        </div>
+      </header>
+
+      <section class="profile-card" aria-label="ข้อมูลโปรไฟล์">
+        <div class="avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner" id="avatar-inner">B</div>
+          </div>
+          <span class="status-dot-avatar" id="avatar-status-dot" aria-hidden="true"></span>
+        </div>
+
+        <div class="name-row">
+          <h1 class="display-name" id="display-name">กำลังโหลด...</h1>
+          <span class="verified-badge" id="verified-badge" aria-label="ยืนยันตัวตนแล้ว"></span>
+        </div>
+        <p class="handle-text" id="handle-text"></p>
+        <p class="bio-text" id="bio-text"></p>
+
+        <div class="status-pill" id="status-pill" style="display: none">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="status-pill-text"></span>
+        </div>
+
+        <nav class="socials-row" id="socials-row" aria-label="ช่องทางโซเชียลมีเดีย"></nav>
+      </section>
+
+      <!-- Tab Panel: Links -->
+      <section class="tab-panel active" id="panel-links" role="tabpanel" aria-labelledby="tab-links">
+        <div id="links-container">
+          <div class="links-stack">
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab Panel: Highlights -->
+      <section class="tab-panel" id="panel-highlights" role="tabpanel" aria-labelledby="tab-highlights">
+        <div class="section-label">ผลงาน &amp; ไฮไลต์</div>
+        <div id="highlights-container"></div>
+      </section>
+
+      <!-- Tab Panel: Contact -->
+      <section class="tab-panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact">
+        <div class="section-label">ช่องทางติดต่อ</div>
+        <div class="contact-list" id="contact-list"></div>
+
+        <div class="contact-form-card">
+          <h2 class="contact-form-title">ส่งข้อความด่วน</h2>
+          <p class="contact-form-desc">ข้อความจะถูกส่งเข้ากล่องข้อความหลังบ้านโดยตรง</p>
+          <form id="contact-form">
+            <div class="sr-only" aria-hidden="true">
+              <label for="website-hp">Website</label>
+              <input id="website-hp" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="sender_name">ชื่อของคุณ</label>
+              <input class="input" id="sender_name" name="sender_name" type="text" required maxlength="80" placeholder="เช่น นรินทร์" />
+            </div>
+            <div class="field">
+              <label for="sender_contact">ช่องทางติดต่อกลับ</label>
+              <input class="input" id="sender_contact" name="sender_contact" type="text" required maxlength="120" placeholder="อีเมล / LINE ID / เบอร์โทร" />
+            </div>
+            <div class="field">
+              <label for="msg_body">ข้อความ</label>
+              <textarea class="textarea" id="msg_body" name="body" required maxlength="1000" placeholder="รายละเอียดที่ต้องการพูดคุยหรือสอบถาม..."></textarea>
+            </div>
+            <button type="submit" class="primary-btn" id="contact-submit">ส่งข้อความ</button>
+            <div class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span id="footer-text"></span>
+      </footer>
+    </main>
+
+    <!-- Floating Tab Bar -->
+    <div class="floating-tabbar-wrap">
+      <div class="floating-tabbar" role="tablist" aria-label="เมนูหลัก">
+        <button type="button" class="tab-btn" id="tab-links" role="tab" aria-selected="true" aria-controls="panel-links" data-tab="links">
+          <span id="tab-icon-links"></span>
+          <span>หน้าหลัก</span>
+        </button>
+        <button type="button" class="tab-btn" id="tab-highlights" role="tab" aria-selected="false" aria-controls="panel-highlights" data-tab="highlights">
+          <span id="tab-icon-highlights"></span>
+          <span>ไฮไลต์</span>
+        </button>
+        <button type="button" class="tab-btn" id="tab-contact" role="tab" aria-selected="false" aria-controls="panel-contact" data-tab="contact">
+          <span id="tab-icon-contact"></span>
+          <span>ติดต่อ</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/js/biolink.js"></script>
+  </body>
+</html>

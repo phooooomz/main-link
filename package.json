@@ -1,0 +1,20 @@
+{
+  "name": "minimal-biolink",
+  "version": "1.0.0",
+  "description": "Minimalist dark gray/black biolink with Kanit font, floating tab bar, and Node.js + SQLite admin backend.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "reset-admin": "node scripts/reset-admin.js",
+    "deploy:cf": "wrangler pages deploy . --project-name minimal-biolink",
+    "deploy:cf:dev": "wrangler pages dev . --project-name minimal-biolink"
+  },
+  "devDependencies": {
+    "wrangler": "^3.x"
+  }
+}
