@@ -1,9 +1,5 @@
-name = "minimal-biolink"
+name = "main-link"
 compatibility_date = "2026-12-27"
-
-[build]
-  command = ""
-  functions = "pages/functions"
 
 [[d1_databases]]
   binding = "DB"
