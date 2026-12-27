@@ -9,7 +9,7 @@ compatibility_date = "2026-12-27"
 [[d1_databases]]
   binding = "DB"
   database_name = "minimal-biolink"
-  database_id = ""
+  database_id = "7fbe2063-a0d2-452f-8b77-82fb1316fa5f"
 
 [vars]
   NODE_ENV = "production"
